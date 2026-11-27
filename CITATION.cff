@@ -4,7 +4,7 @@ title: "PI-ANN-NGAW3: physics-informed artificial neural network models for mult
 version: 1.0.0
 date-released: 2026-11-27
 license: MIT
-repository-code: "https://github.com/<github-user>/PI-ANN-NGAW3"
+repository-code: "https://github.com/CLALLAWMAWMA/PI-ANN-NGAW3"
 authors:
   - family-names: Lallawmawma
     given-names: C
