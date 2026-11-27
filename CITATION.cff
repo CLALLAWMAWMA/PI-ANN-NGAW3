@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code or the trained models, please cite the article and this software."
+title: "PI-ANN-NGAW3: physics-informed artificial neural network models for multi-component ground-motion intensity measures from NGA-West3"
+version: 1.0.0
+date-released: 2026-11-27
+license: MIT
+repository-code: "https://github.com/<github-user>/PI-ANN-NGAW3"
+authors:
+  - family-names: Lallawmawma
+    given-names: C
+    affiliation: "International Centre of Excellence for Dams (ICED), Indian Institute of Technology Roorkee"
+    email: clallawmawma1@eq.iitr.ac.in
+  - family-names: Gupta
+    given-names: Ravindra Kumar
+    affiliation: "International Centre of Excellence for Dams (ICED), Indian Institute of Technology Roorkee"
+  - family-names: Gogoi
+    given-names: Ashim
+    affiliation: "International Centre of Excellence for Dams (ICED), Indian Institute of Technology Roorkee"
+  - family-names: Sharma
+    given-names: M.L.
+    affiliation: "International Centre of Excellence for Dams (ICED), Indian Institute of Technology Roorkee"
+  - family-names: Chopra
+    given-names: Sumer
+    affiliation: "International Centre of Excellence for Dams (ICED), Indian Institute of Technology Roorkee"
+preferred-citation:
+  type: article
+  title: "Physics-Informed ANN Models for Multi-Component Prediction of Spectral and Non-Spectral Ground-Motion Intensity Measures Using NGA-West3"
+  authors:
+    - family-names: Lallawmawma
+      given-names: C
+    - family-names: Gupta
+      given-names: Ravindra Kumar
+    - family-names: Gogoi
+      given-names: Ashim
+    - family-names: Sharma
+      given-names: M.L.
+    - family-names: Chopra
+      given-names: Sumer
+  journal: "Computers & Geosciences"
+  year: 2026
+  notes: "Submitted"

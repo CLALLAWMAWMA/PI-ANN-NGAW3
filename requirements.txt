@@ -1,0 +1,12 @@
+# Versions used in the study (Python 3.13); newer versions are expected to work
+numpy>=2.3
+pandas>=3.0
+pyarrow>=26.0
+scipy>=1.18
+scikit-learn>=1.9
+torch>=2.15
+xgboost>=3.4
+shap>=0.54
+matplotlib>=3.10
+# optional: only for the comparison with NGA-West2 models (17_extra.py ngaw2)
+# openquake.engine>=3.25
